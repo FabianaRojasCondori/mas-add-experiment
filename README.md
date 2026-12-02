@@ -121,8 +121,8 @@ Devuelve estrictamente el siguiente JSON:
 ### Clonar el repositorio
 
 ```bash
-git clone https://github.com/FabianaRojasCondori/mas-add.git
-cd mas-add
+git clone https://github.com/FabianaRojasCondori/mas-add-experiment.git
+cd mas-add-experiment
 ```
 
 ### Crear un entorno y instalar dependencias
