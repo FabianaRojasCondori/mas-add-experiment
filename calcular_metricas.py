@@ -3,7 +3,7 @@ import time
 import statistics
 from groq import Groq
 
-API_KEY = "API_KEY_AQUI"
+API_KEY = "api_key_aqui"
 client = Groq(api_key=API_KEY)
 MODELO = "openai/gpt-oss-120b"
 
